@@ -1,7 +1,7 @@
 # OCI producer only. ADR-038 as partially superseded by Alpine ADR-039.
 # The published Alpine 3.24.3 linux/amd64 manifest is immutable:
 # https://github.com/docker-library/repo-info/blob/master/repos/alpine/remote/3.24.3.md
-FROM alpine:3.24.3@sha256:c26612752c78b18faacd63c7d50f4592c2e7b0f25e0e20e82bd74e465c57ab0d
+FROM alpine:3.25.0@sha256:9a02d613f3a6d99870f9a9dd74a8cd2fe7cd1e61ff8d0b44381464e26b8b8d0d
 
 ARG SOURCE_COMMIT
 ARG RELEASE_VERSION
